@@ -38,21 +38,6 @@
                 <a href="programindex.php?form=signin">
                     SignIn <i class="fa fa-sign-in-alt" style="float:right;"></i>
                 </a>
-                <div class="dropdown-sub">
-                    <a href="#">Whatsapp Views</a>
-                    <div class="mini-list">
-                        <a href="#">Short Videos</a>
-                        <a href="#">Pictures</a>
-                    </div>
-                </div>
-                <div class="dropdown-sub">
-                    <a href="#">Instagram Views</a>
-                    <div class="mini-list">
-                        <a href="#">Stories</a>
-                        <a href="#">Reels</a>
-                    </div>
-                </div>
-                <a href="#">Tick Tock Views</a>
             </div>
         </div>
     </nav>
@@ -61,14 +46,17 @@
         <p>Your one-stop destination for premium hair products, gels, and professional manicure & pedicure services.</p>
         <div class="advert">
             <div class="slideshow">
-                <img src="images/product1.jpg" class="slide" style="display:block;">
-                <img src="images/product2.jpg" class="slide" style="display:none;">
-                <img src="images/product3.jpg" class="slide" style="display:none;">
+                <img src="#" class="slide" style="display:block;" alt="demo pic.">
+            </div>
+
+            <div class="slideshow">
+                <img src="#" class="slide" style="display:block;" alt="demo pic.">
             </div>
         </div>
         <div class="ads">
             <div class="video-section">
-                <iframe width="350" height="200" src="https://www.youtube.com/embed/VIDEO_ID_1?autoplay=1&mute=1&loop=1&playlist=VIDEO_ID_1" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                <iframe width="430" height="250" src="https://www.youtube.com/embed/Gj_knsP6yoE?si=-zU3qA30EHH0-0P-&autoplay=1&mute=1" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <iframe width="430" height="250" src="https://www.youtube.com/embed/NxgDBbb-c-I?si=taHQLLeJu3dG7vYC&autoplay=1&mute=1&start-20" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                 <!-- Add more videos as needed -->
             </div>
         </div>

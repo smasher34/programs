@@ -11,39 +11,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <title>Wallet & Personal Details</title>
     <link rel="stylesheet" href="style.css">
-    <style>
-        .details-container {
-            max-width: 500px;
-            margin: 60px auto;
-            background: #fff;
-            border-radius: 16px;
-            box-shadow: 0 4px 18px rgba(35,40,52,0.08);
-            padding: 32px 24px;
-        }
-        .section-title {
-            font-size: 1.3em;
-            margin-bottom: 18px;
-            color: #232834;
-            font-weight: bold;
-            text-align: center;
-        }
-        .form-group { margin-bottom: 18px; }
-        label { display: block; margin-bottom: 6px; color: #232834; }
-        input[type="text"], input[type="number"] {
-            width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #ccc;
-        }
-        .btn-main {
-            background: #e53935;
-            color: #fff;
-            border: none;
-            padding: 12px 0;
-            width: 100%;
-            border-radius: 6px;
-            font-size: 1.1em;
-            cursor: pointer;
-            margin-bottom: 8px;
-        }
-    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 </head>
 <body>
     <div class="details-container">

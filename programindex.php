@@ -8,54 +8,7 @@ $form = $_GET['form'] ?? 'signin';
     <title>Programs - SignIn/SignUp</title>
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <style>
-        body { background: #fff; }
-        .form-container {
-            max-width: 400px;
-            margin: 60px auto;
-            background: #fff;
-            border-radius: 16px;
-            box-shadow: 0 4px 18px rgba(35,40,52,0.08);
-            padding: 32px 24px;
-        }
-        .form-title {
-            font-size: 1.5em;
-            margin-bottom: 18px;
-            color: #232834;
-            font-weight: bold;
-            text-align: center;
-        }
-        .form-group { margin-bottom: 18px; }
-        label { display: block; margin-bottom: 6px; color: #232834; }
-        input[type="text"], input[type="password"], input[type="email"] {
-            width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #ccc;
-        }
-        .btn-main {
-            background: #e53935;
-            color: #fff;
-            border: none;
-            padding: 12px 0;
-            width: 100%;
-            border-radius: 6px;
-            font-size: 1.1em;
-            cursor: pointer;
-            margin-bottom: 8px;
-        }
-        .btn-link {
-            background: none;
-            border: none;
-            color: #e53935;
-            cursor: pointer;
-            text-decoration: underline;
-            font-size: 1em;
-            margin-left: 4px;
-        }
-        .form-footer {
-            text-align: center;
-            margin-top: 12px;
-        }
-        .hidden { display: none; }
-    </style>
+    
     <script>
         function showSignUp() {
             document.getElementById('signin-form').classList.add('hidden');
